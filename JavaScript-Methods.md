@@ -1,7 +1,7 @@
 You can trigger browse-everything using either data attributes or by calling one of these JavaScrpt methods
 
 ## Example
-
+You can trigger browse-everything like this:
 ```javascript
 $('#browse').browseEverything(options)
 ```
