@@ -1,4 +1,4 @@
-You can trigger browse-everything using either data attributes or by calling one of these JavaScrpt methods
+You can trigger browse-everything using either data attributes (see main [README](https://github.com/projecthydra/browse-everything)) or by calling one of these JavaScrpt methods
 
 ## Example
 You can trigger browse-everything like this:
