@@ -22,6 +22,7 @@ sky_drive:
 box:
   :client_id: <your client id>
   :client_secret: <your client secret>
+  :max_upload_file_size: 5368709120
 drop_box:
   :app_key: <your client id>
   :app_secret: <your app secret>
@@ -36,6 +37,13 @@ You must register your application with each cloud provider separately:
 * Dropbox: [https://www.dropbox.com/developers/apps/create](https://www.dropbox.com/developers/apps/create)
 * Box: [https://app.box.com/developers/services/edit/](https://app.box.com/developers/services/edit/)
 * GoogleDrive: [https://code.google.com/apis/console](https://code.google.com/apis/console)
+
+#### Optional Configuration Parameters
+
+You may optionally set a maximum upload size for each provider
+```
+ :max_upload_file_size: 5368709120
+```
 
 ### Adding the Routes
 
