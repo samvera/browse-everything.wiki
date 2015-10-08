@@ -2,7 +2,7 @@
 
 If you want to auto-generate a sample config/browse_everything_providers.yml and automatically add BrowseEverything to your routes, run this generator:
 
-    $ rails g browse_anything:config
+    $ rails g browse_everything:config
 
 Below is an explanation of how to do these things manually.
 
