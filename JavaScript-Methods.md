@@ -1,4 +1,4 @@
-You can trigger browse-everything using either data attributes (see main [README](https://github.com/projecthydra/browse-everything)) or by calling one of these JavaScrpt methods
+You can trigger `browse-everything` using either data attributes (see the [README](https://github.com/samvera/browse-everything/blob/master/README.md)) or by calling one of these JavaScript methods
 
 ## Example
 You can trigger browse-everything like this:
@@ -20,7 +20,7 @@ $('#browse').browseEverything({
 }).cancel(function() {
   // User cancelled the browse operation
 }).fail(function(status, error, text) {
-  // URL retrieval experienced a techical failure
+  // URL retrieval experienced a technical failure
 });
 ```
 
