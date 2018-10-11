@@ -15,28 +15,30 @@ An example config/browse_everything_providers.yml:
 ```yaml
 ---
 file_system:
-  :home: /<location for server file drop>
-sky_drive:
-  :client_id: <your client id>
-  :client_secret: <your client secret>
+  home: /<location for server file drop>
 box:
-  :client_id: <your client id>
-  :client_secret: <your client secret>
-  :max_upload_file_size: 5368709120
-drop_box:
-  :app_key: <your client id>
-  :app_secret: <your app secret>
+  client_id: <your client id>
+  client_secret: <your client secret>
+  max_upload_file_size: 5368709120
+dropbox:
+  client_id: <your client id>
+  client_secret: <your app secret>
 google_drive:
-  :client_id: <your client id>
-  :client_secret: <your client secret>
+  client_id: <your client id>
+  client_secret: <your client secret>
+s3:
+  bucket: <your AWS S3 bucket>
+  app_key: <your AWS S3 key>
+  app_secret: <your AWS S3 secret>
+  region: <your AWS region>
 ```
 
 You must register your application with each cloud provider separately:
 
-* Skydrive: [https://account.live.com/developers/applications/create](https://account.live.com/developers/applications/create)
-* Dropbox: [https://www.dropbox.com/developers/apps/create](https://www.dropbox.com/developers/apps/create)
 * Box: [https://app.box.com/developers/services/edit/](https://app.box.com/developers/services/edit/)
-* GoogleDrive: [https://code.google.com/apis/console](https://code.google.com/apis/console)
+* Dropbox: [https://www.dropbox.com/developers/apps/create](https://www.dropbox.com/developers/apps/create)
+* GoogleDrive: [https://code.google.com/apis/console](https://console.developers.google.com/cloud-resource-manager)
+* Amazon S3: [https://s3.console.aws.amazon.com/s3/home](https://s3.console.aws.amazon.com/s3/home)
 
 #### Optional Configuration Parameters
 
